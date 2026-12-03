@@ -1,0 +1,30 @@
+# Motores Python, PyTorch y FFmpeg (se descargan con download_assets.bat)
+backends/
+
+# Modelos de IA offline (se descargan con download_assets.bat)
+models/
+
+# Repositorio clonado de Seed-VC (se clona con download_assets.bat)
+engine/seed_vc/
+
+# Datos locales del usuario (voces clonadas, historial y configuración)
+data/
+test/
+
+# Temporales de descarga
+.tmp_downloads/
+
+# Electron / Vite / Node.js
+app/node_modules/
+app/dist/
+app/dist-ui/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Logs y sistema
+*.log
+.DS_Store
+Thumbs.db

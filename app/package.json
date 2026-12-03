@@ -1,0 +1,37 @@
+{
+  "name": "lupas-voice-replace",
+  "version": "1.0.0",
+  "description": "Lupa's Voice Replace - Offline AI Voice Cloning & Conversion",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build:ui": "vite build",
+    "build:exe": "vite build && electron-builder --win --dir"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "vite": "^6.0.3"
+  },
+  "build": {
+    "appId": "com.lupas.voicereplace",
+    "productName": "LupasVoiceReplace",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "dist-ui/**/*",
+      "electron/**/*"
+    ],
+    "win": {
+      "target": "dir",
+      "signAndEditExecutable": false
+    }
+  }
+}
